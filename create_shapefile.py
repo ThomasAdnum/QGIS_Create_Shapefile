@@ -20,7 +20,8 @@ from qgis.PyQt.QtWidgets import QFileDialog, QInputDialog
 from qgis.utils import iface
 
 #config
-QML_STYLE_PATH = r"Q:\1001_AIC_Orange_Creek\3_QA\Markups\QA_Markups_Styling.qml"
+#add your styling path here
+QML_STYLE_PATH = r"INSERT YOUR STYLE TEMPLATE PATH HERE"
 
 def create_qa_shapefile():
     """create an empty polygon layer with an error_code field and basic styling"""
